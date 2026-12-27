@@ -1,5 +1,5 @@
-# Joy Architectural Travel｜Joy 
-Explore the world through architecture.
+# Joy Architectural Travel｜Joy 建筑旅行
+Explore the world through architecture. 从建筑的视角探索世界，读懂一座城市的故事。
 ## About this project｜关于这个项目
 Joy Architectural Travel is an independent project focused on architecture, cities, culture and design.
 
